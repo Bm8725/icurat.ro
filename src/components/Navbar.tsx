@@ -178,7 +178,7 @@ export default function Navbar() {
       <header className="w-full h-16 bg-white/80 backdrop-blur-lg border-b border-slate-100 flex items-center justify-between px-6 md:hidden sticky top-0 z-50">
         <Link href="/" className="flex items-center gap-2">
           <LogoMark className="w-7 h-7" />
-          <span className="font-bold text-base tracking-tight">iCURAT<span className="font-semibold text-[#0B5FFF]">.ro</span></span>
+          <span className="font-bold text-base tracking-tight">medclean<span className="font-semibold text-[#0B5FFF]">.solutions</span></span>
         </Link>
 
       </header>
