@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "icurat.ro | Curățenie clinică",
-  description: "Platformă integrată pentru produse și servicii de curățenie clinică.",
+  title: "medclean.solutions | Curățenie clinică profesionala",
+  description: "Platformă integrată pentru produse și servicii de curățenie clinică. Digitalizare si automatizare integrate. Medical cleaning solutions.",
 };
 
 export default function RootLayout({
