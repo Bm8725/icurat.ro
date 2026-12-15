@@ -101,7 +101,7 @@ export default function Navbar() {
             <Link href="/" className="flex items-center gap-3">
               <LogoMark className="w-9 h-9" />
               <span className="font-bold text-xl tracking-tight text-slate-900">
-                iCURAT<span className="font-semibold text-[#0B5FFF] tracking-wide">.ro</span>
+                medclean<span className="font-semibold text-[#0B5FFF] tracking-wide">.solutions</span>
               </span>
             </Link>
           </motion.div>

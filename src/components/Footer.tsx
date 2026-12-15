@@ -64,7 +64,7 @@ export default function Footer() {
           <div className="col-span-2 md:col-span-1 space-y-4">
             <div className="space-y-2">
               <Link href="/" className="text-lg font-bold tracking-tight block">
-                iCURAT.ro
+                medclean.solutions
               </Link>
               <p className="text-xs text-slate-400 font-light leading-relaxed max-w-sm">
                 Produse profesionale și servicii de curățenie de înaltă calitate.
@@ -140,7 +140,7 @@ export default function Footer() {
         {/* ZONA DE JOS: Copyright și link-uri legale */}
         <div className="pt-8 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-light text-slate-400">
           <div className="text-center sm:text-left">
-            © {currentYear} icurat.ro. Toate drepturile rezervate.
+            © {currentYear} medclean.solutions. Toate drepturile rezervate.
           </div>
           
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 font-normal text-slate-500/90">
